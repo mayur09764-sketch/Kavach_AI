@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Kavach | Missing Child Platform</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffb4ab",
+                        "surface-container-low": "#121c2a",
+                        "on-secondary-fixed-variant": "#930013",
+                        "on-secondary-container": "#ffaea8",
+                        "on-secondary": "#68000a",
+                        "inverse-on-surface": "#27313f",
+                        "on-tertiary-fixed": "#001e30",
+                        "secondary-fixed": "#ffdad7",
+                        "inverse-primary": "#bf0715",
+                        "tertiary-container": "#0078b2",
+                        "tertiary-fixed-dim": "#90cdff",
+                        "inverse-surface": "#d9e3f6",
+                        "secondary-container": "#a40217",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "surface": "#091421",
+                        "on-tertiary-fixed-variant": "#004b71",
+                        "error": "#ffb4ab",
+                        "primary-container": "#dc2626",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed": "#410004",
+                        "surface-container-high": "#212b39",
+                        "on-primary-fixed": "#410002",
+                        "surface-container-lowest": "#050f1c",
+                        "surface-dim": "#091421",
+                        "on-background": "#d9e3f6",
+                        "surface-variant": "#2b3544",
+                        "on-surface-variant": "#e6bdb8",
+                        "on-primary-container": "#fff6f5",
+                        "surface-bright": "#303a48",
+                        "tertiary": "#90cdff",
+                        "surface-tint": "#ffb4ab",
+                        "surface-container-highest": "#2b3544",
+                        "on-tertiary": "#003450",
+                        "on-primary-fixed-variant": "#93000b",
+                        "secondary": "#ffb3ad",
+                        "secondary-fixed-dim": "#ffb3ad",
+                        "tertiary-fixed": "#cbe6ff",
+                        "outline-variant": "#5c403c",
+                        "on-error": "#690005",
+                        "background": "#091421",
+                        "outline": "#ac8884",
+                        "on-tertiary-container": "#f3f8ff",
+                        "on-surface": "#d9e3f6",
+                        "error-container": "#93000a",
+                        "primary-fixed": "#ffdad6",
+                        "surface-container": "#16202e",
+                        "on-primary": "#690005"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .bilingual-weight-110 {
+            font-size: 1.1em;
+        }
+
+        .no-line-rule {
+            border: none !important;
+        }
+
+        .glass-header {
+            background: rgba(9, 20, 33, 0.7);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+    <!-- Top Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/70 backdrop-blur-xl shadow-[0_20px_40px_rgba(5,15,28,0.4)]">
+        <div class="flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+            <div class="text-2xl font-black tracking-tighter text-red-600 dark:text-red-600 uppercase font-headline">
+                Kavach | कवच
+            </div>
+            <div
+                class="hidden md:flex items-center space-x-8 font-['Manrope'] antialiased text-sm font-medium tracking-wide">
+                <a class="text-slate-300 hover:text-white transition-colors" href="home_kavach.html">Home</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="maps.html">Safety Map</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="Aibot.html">AI Chatbot</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="helpline.html">Helplines</a>
+                <a class="text-red-500 font-bold border-b-2 border-red-600 pb-1" href="missing.html">Missing Child</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button
+                    class="material-symbols-outlined text-slate-300 hover:text-white transition-all duration-300 p-2 hover:bg-white/5 rounded-full"
+                    data-icon="notifications">notifications</button>
+                <div class="flex items-center space-x-3 ml-4">
+                    <span class="text-slate-300 text-sm font-medium">EN | हिं</span>
+                    <button
+                        class="bg-primary-container text-on-primary-container px-5 py-2 rounded-lg font-bold text-sm scale-95 active:scale-90 transition-transform">
+                        Login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-24 pb-20 px-4 md:px-12 lg:px-24 max-w-7xl mx-auto min-h-screen">
+        <!-- Header Section -->
+        <header class="mb-16 flex flex-col md:flex-row items-center justify-between gap-12">
+            <div class="max-w-2xl text-left">
+                <h1 class="font-headline text-5xl md:text-6xl font-extrabold tracking-tight mb-4">
+                    <span class="text-primary-container">👶</span> Missing Child | <span
+                        class="bilingual-weight-110">लापता बच्चा</span>
+                </h1>
+                <p
+                    class="text-slate-400 text-xl font-medium tracking-wide border-l-4 border-primary-container pl-6 py-2 italic">
+                    Every second counts. Your report can bring a smile back home.
+                </p>
+            </div>
+            <div
+                class="relative w-full max-w-md aspect-square bg-surface-container-low rounded-full flex items-center justify-center overflow-hidden border border-outline-variant/10">
+                <div class="absolute inset-0 bg-gradient-to-br from-primary-container/20 to-transparent"></div>
+                <!-- Flat Protective Illustration -->
+                <div class="relative flex flex-col items-center">
+                    <span class="material-symbols-outlined text-[120px] text-primary-container/40"
+                        style="font-variation-settings: 'FILL' 1;">shield</span>
+                    <span
+                        class="material-symbols-outlined absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[80px] text-on-surface"
+                        style="font-variation-settings: 'FILL' 1;">child_care</span>
+                    <span
+                        class="material-symbols-outlined absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[140px] text-primary/20"
+                        style="font-variation-settings: 'FILL' 0;">pan_tool</span>
+                </div>
+            </div>
+        </header>
+        <!-- Two Column Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Left: Report Form -->
+            <section class="lg:col-span-7">
+                <div class="bg-surface-container-low rounded-xl p-8 shadow-2xl border border-outline-variant/5">
+                    <div class="mb-8 flex items-center justify-between">
+                        <h2 class="font-headline text-2xl font-bold text-on-background">Report Missing Case</h2>
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container text-xs font-bold uppercase tracking-widest rounded-full border border-primary-container/20">Priority
+                            1</span>
+                    </div>
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold text-slate-400 uppercase tracking-wider">Child Name |
+                                    नाम</label>
+                                <input
+                                    class="w-full bg-surface-container-lowest border-none rounded-lg p-4 text-on-surface focus:ring-2 focus:ring-primary-container"
+                                    placeholder="Enter full name" type="text" />
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold text-slate-400 uppercase tracking-wider">Age |
+                                    उम्र</label>
+                                <input
+                                    class="w-full bg-surface-container-lowest border-none rounded-lg p-4 text-on-surface focus:ring-2 focus:ring-primary-container"
+                                    placeholder="Years" type="number" />
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold text-slate-400 uppercase tracking-wider">Gender |
+                                    लिंग</label>
+                                <select
+                                    class="w-full bg-surface-container-lowest border-none rounded-lg p-4 text-on-surface focus:ring-2 focus:ring-primary-container">
+                                    <option>Select</option>
+                                    <option>Male</option>
+                                    <option>Female</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold text-slate-400 uppercase tracking-wider">Last Seen
+                                    Location | स्थान</label>
+                                <div class="relative">
+                                    <span
+                                        class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-500">location_on</span>
+                                    <input
+                                        class="w-full bg-surface-container-lowest border-none rounded-lg p-4 pl-12 text-on-surface focus:ring-2 focus:ring-primary-container"
+                                        placeholder="City, Landmark" type="text" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold text-slate-400 uppercase tracking-wider">Date &amp; Time
+                                    | दिनांक और समय</label>
+                                <input
+                                    class="w-full bg-surface-container-lowest border-none rounded-lg p-4 text-on-surface focus:ring-2 focus:ring-primary-container"
+                                    type="datetime-local" />
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold text-slate-400 uppercase tracking-wider">Parent/Guardian
+                                    Contact | संपर्क</label>
+                                <input
+                                    class="w-full bg-surface-container-lowest border-none rounded-lg p-4 text-on-surface focus:ring-2 focus:ring-primary-container"
+                                    placeholder="+91 XXXXX XXXXX" type="tel" />
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold text-slate-400 uppercase tracking-wider">Physical
+                                Description | शारीरिक विवरण</label>
+                            <textarea
+                                class="w-full bg-surface-container-lowest border-none rounded-lg p-4 text-on-surface focus:ring-2 focus:ring-primary-container"
+                                placeholder="Mention clothes, height, any identifying marks..." rows="3"></textarea>
+                        </div>
+                        <div
+                            class="bg-surface-container-lowest border-2 border-dashed border-outline-variant/30 rounded-xl p-8 text-center group hover:border-primary-container/50 transition-colors cursor-pointer">
+                            <span
+                                class="material-symbols-outlined text-4xl text-slate-500 group-hover:text-primary-container mb-2"
+                                data-icon="add_a_photo">add_a_photo</span>
+                            <p class="text-sm font-medium text-slate-400">Upload Recent Photograph</p>
+                            <p class="text-xs text-slate-600 mt-1">PNG, JPG up to 10MB</p>
+                        </div>
+                        <button
+                            class="w-full bg-gradient-to-r from-primary-container to-on-secondary-fixed-variant text-white font-black py-5 rounded-lg text-lg uppercase tracking-widest shadow-lg shadow-primary-container/20 hover:brightness-110 active:scale-[0.98] transition-all"
+                            type="submit">
+                            Submit Report | रिपोर्ट दर्ज करें
+                        </button>
+                    </form>
+                </div>
+            </section>
+            <!-- Right: Active Cases -->
+            <section class="lg:col-span-5 space-y-8">
+                <div class="flex items-center justify-between">
+                    <h2 class="font-headline text-2xl font-bold text-on-background">Active Alerts</h2>
+                    <span class="text-primary-container flex items-center gap-2 animate-pulse font-bold text-sm">
+                        <span class="w-2 h-2 rounded-full bg-primary-container"></span> LIVE
+                    </span>
+                </div>
+                <div class="space-y-6">
+                    <!-- Case Card 1 -->
+                    <div
+                        class="bg-surface-container rounded-xl p-6 border-l-4 border-primary-container hover:bg-surface-bright transition-all">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-24 h-24 bg-surface-container-lowest rounded-lg flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-slate-700 text-4xl">child_care</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h3 class="font-bold text-lg">Aryan Sharma</h3>
+                                        <p class="text-xs font-medium text-slate-500 uppercase tracking-tighter">Age: 7
+                                            | Male</p>
+                                    </div>
+                                    <span
+                                        class="bg-primary-container/20 text-primary-container text-[10px] font-black px-2 py-1 rounded-sm uppercase">Missing</span>
+                                </div>
+                                <p class="mt-2 text-sm text-slate-400 flex items-center gap-1">
+                                    <span class="material-symbols-outlined text-sm">location_on</span> Nehru Park, New
+                                    Delhi
+                                </p>
+                                <div class="mt-4 flex gap-2">
+                                    <button
+                                        class="flex-1 bg-surface-container-highest py-2 rounded text-xs font-bold hover:bg-slate-700 flex items-center justify-center gap-2">
+                                        <span class="material-symbols-outlined text-sm">share</span> Share
+                                    </button>
+                                    <button
+                                        class="flex-1 bg-primary-container/10 text-primary-container py-2 rounded text-xs font-bold hover:bg-primary-container hover:text-white transition-colors flex items-center justify-center gap-2">
+                                        <span class="material-symbols-outlined text-sm">call</span> Call
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Case Card 2 (Found) -->
+                    <div
+                        class="bg-surface-container rounded-xl p-6 border-l-4 border-green-600/50 hover:bg-surface-bright transition-all">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-24 h-24 bg-surface-container-lowest rounded-lg flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-slate-700 text-4xl">child_care</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h3 class="font-bold text-lg">Priya Kumari</h3>
+                                        <p class="text-xs font-medium text-slate-500 uppercase tracking-tighter">Age: 5
+                                            | Female</p>
+                                    </div>
+                                    <span
+                                        class="bg-green-600/20 text-green-500 text-[10px] font-black px-2 py-1 rounded-sm uppercase">Found
+                                        Safe ✅</span>
+                                </div>
+                                <p class="mt-2 text-sm text-slate-400 flex items-center gap-1">
+                                    <span class="material-symbols-outlined text-sm text-green-500">check_circle</span>
+                                    Reunited with family in Mumbai
+                                </p>
+                                <div class="mt-4 flex gap-2">
+                                    <button
+                                        class="w-full bg-green-600/10 text-green-500 py-2 rounded text-xs font-bold flex items-center justify-center gap-2">
+                                        View Success Story
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Case Card 3 -->
+                    <div
+                        class="bg-surface-container rounded-xl p-6 border-l-4 border-primary-container hover:bg-surface-bright transition-all">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-24 h-24 bg-surface-container-lowest rounded-lg flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-slate-700 text-4xl">child_care</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h3 class="font-bold text-lg">Unknown Child</h3>
+                                        <p class="text-xs font-medium text-slate-500 uppercase tracking-tighter">Age: ~4
+                                            | Female</p>
+                                    </div>
+                                    <span
+                                        class="bg-primary-container/20 text-primary-container text-[10px] font-black px-2 py-1 rounded-sm uppercase">Missing</span>
+                                </div>
+                                <p class="mt-2 text-sm text-slate-400 flex items-center gap-1">
+                                    <span class="material-symbols-outlined text-sm">location_on</span> Railway Station,
+                                    Patna
+                                </p>
+                                <div class="mt-4 flex gap-2">
+                                    <button
+                                        class="flex-1 bg-surface-container-highest py-2 rounded text-xs font-bold hover:bg-slate-700 flex items-center justify-center gap-2">
+                                        <span class="material-symbols-outlined text-sm">share</span> Share
+                                    </button>
+                                    <button
+                                        class="flex-1 bg-primary-container/10 text-primary-container py-2 rounded text-xs font-bold hover:bg-primary-container hover:text-white transition-colors flex items-center justify-center gap-2">
+                                        <span class="material-symbols-outlined text-sm">call</span> Call
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/10">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="material-symbols-outlined text-primary-container"
+                            style="font-variation-settings: 'FILL' 1;">info</span>
+                        <h4 class="font-bold text-sm uppercase tracking-widest text-slate-400">Did you know?</h4>
+                    </div>
+                    <p class="text-xs text-slate-500 leading-relaxed italic">
+                        Kavach uses facial recognition AI to match uploaded photos against a national database of
+                        unidentified children found across shelters.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-slate-950 dark:bg-[#091421] w-full border-t border-white/5 mt-24">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full font-['Inter'] text-xs uppercase tracking-widest">
+            <div class="mb-6 md:mb-0">
+                <div class="text-lg font-black text-red-600 mb-2">KAVACH</div>
+                <p class="text-slate-500">kavach @2026. Suraksha har kadam par.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8">
+                <a class="text-slate-500 hover:text-red-400 transition-all opacity-80 hover:opacity-100"
+                    href="#">Privacy Policy</a>
+                <a class="text-slate-500 hover:text-red-400 transition-all opacity-80 hover:opacity-100" href="#">Terms
+                    of Service</a>
+                <a class="text-slate-500 hover:text-red-400 transition-all opacity-80 hover:opacity-100"
+                    href="#">Contact Us</a>
+                <a class="text-red-500 underline transition-all opacity-80 hover:opacity-100" href="#">Emergency 112</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

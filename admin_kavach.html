@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;500;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffb4ab",
+                        "surface-container-low": "#121c2a",
+                        "on-secondary-fixed-variant": "#930013",
+                        "on-secondary-container": "#ffaea8",
+                        "on-secondary": "#68000a",
+                        "inverse-on-surface": "#27313f",
+                        "on-tertiary-fixed": "#001e30",
+                        "secondary-fixed": "#ffdad7",
+                        "inverse-primary": "#bf0715",
+                        "tertiary-container": "#0078b2",
+                        "tertiary-fixed-dim": "#90cdff",
+                        "inverse-surface": "#d9e3f6",
+                        "secondary-container": "#a40217",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "surface": "#091421",
+                        "on-tertiary-fixed-variant": "#004b71",
+                        "error": "#ffb4ab",
+                        "primary-container": "#dc2626",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed": "#410004",
+                        "surface-container-high": "#212b39",
+                        "on-primary-fixed": "#410002",
+                        "surface-container-lowest": "#050f1c",
+                        "surface-dim": "#091421",
+                        "on-background": "#d9e3f6",
+                        "surface-variant": "#2b3544",
+                        "on-surface-variant": "#e6bdb8",
+                        "on-primary-container": "#fff6f5",
+                        "surface-bright": "#303a48",
+                        "tertiary": "#90cdff",
+                        "surface-tint": "#ffb4ab",
+                        "surface-container-highest": "#2b3544",
+                        "on-tertiary": "#003450",
+                        "on-primary-fixed-variant": "#93000b",
+                        "secondary": "#ffb3ad",
+                        "secondary-fixed-dim": "#ffb3ad",
+                        "tertiary-fixed": "#cbe6ff",
+                        "outline-variant": "#5c403c",
+                        "on-error": "#690005",
+                        "background": "#091421",
+                        "outline": "#ac8884",
+                        "on-tertiary-container": "#f3f8ff",
+                        "on-surface": "#d9e3f6",
+                        "error-container": "#93000a",
+                        "primary-fixed": "#ffdad6",
+                        "surface-container": "#16202e",
+                        "on-primary": "#690005"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .bilingual-weight-110 {
+            line-height: 1.1;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+    <!-- Sidebar Navigation Shell -->
+    <aside
+        class="h-screen w-64 fixed left-0 top-0 bg-slate-900 dark:bg-[#121C2A] flex flex-col h-full py-6 font-['Manrope'] text-base bilingual-weight-110 z-50">
+        <div class="px-6 mb-10">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary-container rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white"
+                        style="font-variation-settings: 'FILL' 1;">shield</span>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-red-600">Kavach Admin</h1>
+                    <p class="text-[10px] text-slate-500 uppercase tracking-widest">Safety Control Center</p>
+                </div>
+            </div>
+        </div>
+        <nav class="flex-1 space-y-1">
+            <!-- Active Tab: Dashboard -->
+            <a class="flex items-center gap-4 bg-red-600/10 text-red-500 border-r-4 border-red-600 py-3 px-6 transition-all duration-200 ease-in-out"
+                href="#">
+                <span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                <span>Dashboard</span>
+            </a>
+            <a class="flex items-center gap-4 text-slate-400 py-3 px-6 hover:bg-slate-800 transition-all duration-200 ease-in-out hover:text-white"
+                href="#">
+                <span class="material-symbols-outlined" data-icon="emergency">emergency</span>
+                <span>SOS Alerts</span>
+            </a>
+            <a class="flex items-center gap-4 text-slate-400 py-3 px-6 hover:bg-slate-800 transition-all duration-200 ease-in-out hover:text-white"
+                href="#">
+                <span class="material-symbols-outlined" data-icon="report_problem">report_problem</span>
+                <span>Unsafe Reports</span>
+            </a>
+            <a class="flex items-center gap-4 text-slate-400 py-3 px-6 hover:bg-slate-800 transition-all duration-200 ease-in-out hover:text-white"
+                href="#">
+                <span class="material-symbols-outlined" data-icon="child_care">child_care</span>
+                <span>Missing Children</span>
+            </a>
+            <a class="flex items-center gap-4 text-slate-400 py-3 px-6 hover:bg-slate-800 transition-all duration-200 ease-in-out hover:text-white"
+                href="#">
+                <span class="material-symbols-outlined" data-icon="group">group</span>
+                <span>Users</span>
+            </a>
+            <a class="flex items-center gap-4 text-slate-400 py-3 px-6 hover:bg-slate-800 transition-all duration-200 ease-in-out hover:text-white"
+                href="#">
+                <span class="material-symbols-outlined" data-icon="call">call</span>
+                <span>Helplines</span>
+            </a>
+        </nav>
+        <div class="px-6 mt-auto">
+            <button
+                class="w-full bg-primary-container text-white py-3 rounded-md font-bold text-sm mb-6 flex items-center justify-center gap-2 hover:brightness-110 transition-all active:scale-95 shadow-[0_10px_20px_rgba(220,38,38,0.2)]">
+                <span class="material-symbols-outlined text-sm"
+                    style="font-variation-settings: 'FILL' 1;">emergency_share</span>
+                Emergency SOS
+            </button>
+            <a class="flex items-center gap-4 text-slate-500 py-3 hover:text-red-400 transition-colors" href="#">
+                <span class="material-symbols-outlined" data-icon="logout">logout</span>
+                <span>Logout</span>
+            </a>
+        </div>
+    </aside>
+    <!-- Main Content Area -->
+    <main class="ml-64 min-h-screen bg-surface p-8 lg:p-12 overflow-x-hidden">
+        <!-- Header Section -->
+        <header class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div>
+                <h2 class="text-4xl font-headline font-extrabold tracking-tight text-on-surface mb-2">
+                    Admin Dashboard <span class="text-slate-500 font-light ml-4">| डैशबोर्ड</span>
+                </h2>
+                <div class="flex items-center gap-3 text-slate-400">
+                    <span class="material-symbols-outlined text-sm">calendar_today</span>
+                    <span class="text-sm font-medium">Monday, 24 May 2025</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
+                    <span class="text-xs uppercase tracking-widest font-bold text-red-500">System Live</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="bg-surface-container-high p-3 rounded-lg hover:bg-surface-bright transition-colors">
+                    <span class="material-symbols-outlined">notifications</span>
+                </button>
+                <div
+                    class="flex items-center gap-3 bg-surface-container-low px-4 py-2 rounded-lg border border-white/5">
+                    <div class="text-right">
+                        <p class="text-xs font-bold text-on-surface">Admin User</p>
+                        <p class="text-[10px] text-slate-500 uppercase">Super Admin</p>
+                    </div>
+                    <img alt="Admin Avatar"
+                        class="w-10 h-10 rounded-full object-cover border-2 border-primary-container"
+                        data-alt="Professional portrait of a male system administrator"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZmf-GZBA-wkrYle3QR1OPkIWrg3Gru0rlZ86e4hu699rY4JpZNlW88CDCgtnaE9-XtRpE5G0_D4NIACIXqYJq4vxeEJYwpZ3a6FMsfkM17ga4Kf38KkAKD9LI1vGWp3KQMsHiLJTXOjtI33k3npdN2etsq2fNBU0vua8g9YcljBxC822B8kRqrQo9kV3YCXTRRlIP6PEfszeOadaqB04ZyYhZCbFmnbMpggBkcLOtR-TeoFrhXhQdVMo8_DoJpml_JJwQntQY-ck" />
+                </div>
+            </div>
+        </header>
+        <!-- Stats Bento Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            <!-- SOS Alerts Card -->
+            <div
+                class="bg-surface-container-low p-6 rounded-xl border-l-4 border-red-600 hover:bg-surface-container transition-colors group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-3 bg-red-600/10 rounded-lg group-hover:bg-red-600/20 transition-colors">
+                        <span class="material-symbols-outlined text-red-500"
+                            style="font-variation-settings: 'FILL' 1;">emergency</span>
+                    </div>
+                    <span
+                        class="text-[10px] font-bold text-red-500 uppercase bg-red-600/10 px-2 py-1 rounded">Urgent</span>
+                </div>
+                <h3 class="text-slate-400 text-sm font-medium mb-1">SOS Alerts <span class="text-[10px] opacity-60">|
+                        आपातकालीन</span></h3>
+                <p class="text-3xl font-headline font-black text-on-surface">12</p>
+                <div class="mt-4 flex items-center gap-2 text-[10px] text-red-400">
+                    <span class="material-symbols-outlined text-xs">trending_up</span>
+                    <span>+4 since last hour</span>
+                </div>
+            </div>
+            <!-- Reports Card -->
+            <div
+                class="bg-surface-container-low p-6 rounded-xl border-l-4 border-amber-500 hover:bg-surface-container transition-colors group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-3 bg-amber-500/10 rounded-lg group-hover:bg-amber-500/20 transition-colors">
+                        <span class="material-symbols-outlined text-amber-500"
+                            style="font-variation-settings: 'FILL' 1;">report_problem</span>
+                    </div>
+                </div>
+                <h3 class="text-slate-400 text-sm font-medium mb-1">Unsafe Reports <span
+                        class="text-[10px] opacity-60">| असुरक्षित रिपोर्ट</span></h3>
+                <p class="text-3xl font-headline font-black text-on-surface">48</p>
+                <div class="mt-4 flex items-center gap-2 text-[10px] text-amber-400">
+                    <span class="material-symbols-outlined text-xs">history</span>
+                    <span>12 pending verification</span>
+                </div>
+            </div>
+            <!-- Missing Card -->
+            <div
+                class="bg-surface-container-low p-6 rounded-xl border-l-4 border-orange-500 hover:bg-surface-container transition-colors group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-3 bg-orange-500/10 rounded-lg group-hover:bg-orange-500/20 transition-colors">
+                        <span class="material-symbols-outlined text-orange-500"
+                            style="font-variation-settings: 'FILL' 1;">child_care</span>
+                    </div>
+                </div>
+                <h3 class="text-slate-400 text-sm font-medium mb-1">Missing Cases <span class="text-[10px] opacity-60">|
+                        लापता बच्चे</span></h3>
+                <p class="text-3xl font-headline font-black text-on-surface">06</p>
+                <div class="mt-4 flex items-center gap-2 text-[10px] text-orange-400">
+                    <span class="material-symbols-outlined text-xs">visibility</span>
+                    <span>Active search in progress</span>
+                </div>
+            </div>
+            <!-- Users Card -->
+            <div
+                class="bg-surface-container-low p-6 rounded-xl border-l-4 border-emerald-500 hover:bg-surface-container transition-colors group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-3 bg-emerald-500/10 rounded-lg group-hover:bg-emerald-500/20 transition-colors">
+                        <span class="material-symbols-outlined text-emerald-500"
+                            style="font-variation-settings: 'FILL' 1;">group</span>
+                    </div>
+                </div>
+                <h3 class="text-slate-400 text-sm font-medium mb-1">Active Users <span class="text-[10px] opacity-60">|
+                        सक्रिय उपयोगकर्ता</span></h3>
+                <p class="text-3xl font-headline font-black text-on-surface">1.2k</p>
+                <div class="mt-4 flex items-center gap-2 text-[10px] text-emerald-400">
+                    <span class="material-symbols-outlined text-xs">expand_less</span>
+                    <span>15% growth this month</span>
+                </div>
+            </div>
+        </section>
+        <!-- Dynamic Content Rows -->
+        <div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
+            <!-- SOS Table Section -->
+            <div class="xl:col-span-2 space-y-8">
+                <div class="bg-surface-container p-1 rounded-2xl shadow-2xl">
+                    <div class="p-6 bg-surface-container-low rounded-xl">
+                        <div class="flex justify-between items-center mb-6">
+                            <h4 class="text-xl font-bold flex items-center gap-3">
+                                <span class="material-symbols-outlined text-red-500">emergency_home</span>
+                                Recent SOS Alerts <span class="text-xs font-normal text-slate-500 ml-2">| हाल के
+                                    अलर्ट</span>
+                            </h4>
+                            <button
+                                class="text-primary text-xs font-bold uppercase tracking-widest hover:underline">View
+                                All</button>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-separate border-spacing-y-3">
+                                <thead class="text-[10px] uppercase tracking-widest text-slate-500">
+                                    <tr>
+                                        <th class="pb-2 px-4">User Details</th>
+                                        <th class="pb-2 px-4">Location</th>
+                                        <th class="pb-2 px-4">Status</th>
+                                        <th class="pb-2 px-4 text-right">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-sm">
+                                    <tr
+                                        class="bg-surface-container-lowest hover:bg-surface-bright transition-colors rounded-lg">
+                                        <td class="py-4 px-4 rounded-l-lg">
+                                            <div class="flex items-center gap-3">
+                                                <div
+                                                    class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-xs font-bold">
+                                                    AK</div>
+                                                <div>
+                                                    <p class="font-bold">Ananya Kapoor</p>
+                                                    <p class="text-xs text-slate-500">+91 98765-XXXXX</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="py-4 px-4">
+                                            <div class="flex items-center gap-2 text-slate-300">
+                                                <span
+                                                    class="material-symbols-outlined text-sm text-red-500">location_on</span>
+                                                <span>Saket, New Delhi</span>
+                                            </div>
+                                        </td>
+                                        <td class="py-4 px-4">
+                                            <span
+                                                class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-600/10 text-red-500 border border-red-600/20">
+                                                Active <span class="ml-1 text-[8px]">| सक्रिय</span>
+                                            </span>
+                                        </td>
+                                        <td class="py-4 px-4 text-right rounded-r-lg">
+                                            <button
+                                                class="bg-red-600 text-white px-4 py-1.5 rounded text-xs font-bold hover:bg-red-700 transition-all">Resolve</button>
+                                        </td>
+                                    </tr>
+                                    <tr
+                                        class="bg-surface-container-lowest hover:bg-surface-bright transition-colors rounded-lg">
+                                        <td class="py-4 px-4 rounded-l-lg">
+                                            <div class="flex items-center gap-3">
+                                                <div
+                                                    class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-xs font-bold">
+                                                    RV</div>
+                                                <div>
+                                                    <p class="font-bold">Rahul Verma</p>
+                                                    <p class="text-xs text-slate-500">+91 91234-XXXXX</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="py-4 px-4">
+                                            <div class="flex items-center gap-2 text-slate-300">
+                                                <span
+                                                    class="material-symbols-outlined text-sm text-red-500">location_on</span>
+                                                <span>Powai, Mumbai</span>
+                                            </div>
+                                        </td>
+                                        <td class="py-4 px-4">
+                                            <span
+                                                class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">
+                                                Resolved <span class="ml-1 text-[8px]">| पूर्ण</span>
+                                            </span>
+                                        </td>
+                                        <td class="py-4 px-4 text-right rounded-r-lg">
+                                            <button
+                                                class="text-slate-500 px-4 py-1.5 rounded text-xs font-bold border border-slate-700 hover:bg-slate-800">Details</button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <!-- Missing Children Section -->
+                <div class="bg-surface-container-low p-8 rounded-2xl border border-white/5">
+                    <div class="flex justify-between items-center mb-8">
+                        <div>
+                            <h4 class="text-xl font-bold tracking-tight">Missing Children Registry</h4>
+                            <p class="text-sm text-slate-500">High priority active search database</p>
+                        </div>
+                        <button
+                            class="bg-white/5 text-on-surface px-4 py-2 rounded-lg text-xs font-bold border border-white/10 hover:bg-white/10 transition-colors">Generate
+                            Report</button>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div
+                            class="bg-surface p-4 rounded-xl flex gap-4 items-center group cursor-pointer hover:ring-1 hover:ring-orange-500/50 transition-all">
+                            <img alt="Missing Child" class="w-16 h-16 rounded-lg object-cover"
+                                data-alt="Portrait of a missing young child for safety alert"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4rwXAIUPO30QtXDUNuxtNt-J-HsROr8widSbgEkQDYToaFfzNausayimHpL1S7bNgAqMswxremoygeZR7XFAMdjeoi2puIvI4uFiJzoAVZlPzlRggqPJNkMn_uKOYQZJuF_zo9pA-FVge8NBGlfVLlMuS4EM2aDV6oszXqnHDFbS2-YwzA1TXXWX97GMAbSHErQLjbhANH4EKv6G2wcve_lXyfcFxRZutRWNUiKQ01jFk6na0d-jKWY_21S4v6X8fcL8kdfr9_DA" />
+                            <div class="flex-1">
+                                <h5 class="font-bold text-on-surface">Aryan S.</h5>
+                                <p class="text-[10px] text-orange-500 font-bold uppercase">Missing: 2 Days ago</p>
+                                <p class="text-xs text-slate-500">Last seen: Sector 14, Gurgaon</p>
+                            </div>
+                            <button
+                                class="p-2 bg-orange-600/10 text-orange-500 rounded-lg hover:bg-orange-600 hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-sm">edit</span>
+                            </button>
+                        </div>
+                        <div
+                            class="bg-surface p-4 rounded-xl flex gap-4 items-center group cursor-pointer hover:ring-1 hover:ring-orange-500/50 transition-all">
+                            <img alt="Missing Child" class="w-16 h-16 rounded-lg object-cover"
+                                data-alt="Portrait of a young girl missing safety report"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUTaFU7d35HTl8rwCalBZrPE49HEGoyRhEoFDl1pt00qi2YAxQrL7rJx3B4du_Yijl-lLvHfMbQb2eN5T-9c2tdg-9XwPJs_0CCBNx-g3w-F7dbGJbocVsRJ6CrdRngZK5jhChhqPV2r4Zerl6Vrz84POJRv_arL1-kJ3EuYp9cIrsQ1qOZW-80F5rfppGlD0-3Z0QZ8JRVy5MAa1Agu5VhRLXnzQiQa8hW6XFVe3MhcdRVOo0CsloACRVf5MT6KTmJZe7nRCBOMg" />
+                            <div class="flex-1">
+                                <h5 class="font-bold text-on-surface">Priya D.</h5>
+                                <p class="text-[10px] text-orange-500 font-bold uppercase">Missing: 5 Hours ago</p>
+                                <p class="text-xs text-slate-500">Last seen: Central Park, Jaipur</p>
+                            </div>
+                            <button
+                                class="p-2 bg-orange-600/10 text-orange-500 rounded-lg hover:bg-orange-600 hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-sm">edit</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sidebar Info Column -->
+            <div class="space-y-8">
+                <!-- Unsafe Reports Feed -->
+                <div class="bg-surface-container-high rounded-2xl p-6 h-full border border-white/5">
+                    <div class="flex items-center justify-between mb-8">
+                        <h4 class="text-lg font-bold">Unsafe Reports</h4>
+                        <span
+                            class="bg-amber-500/20 text-amber-500 text-[10px] px-2 py-0.5 rounded font-black">NEW</span>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="relative pl-6 border-l border-slate-700 pb-2">
+                            <div class="absolute -left-1 top-0 w-2 h-2 rounded-full bg-amber-500"></div>
+                            <div class="mb-2 flex justify-between">
+                                <span class="text-[10px] text-slate-500 font-bold">10:45 AM</span>
+                                <span class="text-[10px] text-amber-500 font-bold">High Intensity</span>
+                            </div>
+                            <p class="text-sm font-medium mb-1">Poor street lighting &amp; suspicious activity</p>
+                            <p class="text-xs text-slate-500 mb-3">Reported by User #2041 • Civil Lines</p>
+                            <button
+                                class="w-full py-2 bg-surface-container text-xs font-bold rounded border border-white/5 hover:bg-surface-bright transition-colors">Verify
+                                Report</button>
+                        </div>
+                        <div class="relative pl-6 border-l border-slate-700 pb-2">
+                            <div class="absolute -left-1 top-0 w-2 h-2 rounded-full bg-slate-500"></div>
+                            <div class="mb-2 flex justify-between">
+                                <span class="text-[10px] text-slate-500 font-bold">09:12 AM</span>
+                                <span class="text-[10px] text-slate-500 font-bold">Moderate</span>
+                            </div>
+                            <p class="text-sm font-medium mb-1">Abandoned construction site safety hazard</p>
+                            <p class="text-xs text-slate-500 mb-3">Reported by User #5521 • Indiranagar</p>
+                            <button
+                                class="w-full py-2 bg-surface-container text-xs font-bold rounded border border-white/5 hover:bg-surface-bright transition-colors">Verify
+                                Report</button>
+                        </div>
+                        <div class="relative pl-6 border-l border-slate-700">
+                            <div class="absolute -left-1 top-0 w-2 h-2 rounded-full bg-slate-500"></div>
+                            <div class="mb-2 flex justify-between">
+                                <span class="text-[10px] text-slate-500 font-bold">Yesterday</span>
+                                <span class="text-[10px] text-slate-500 font-bold">Moderate</span>
+                            </div>
+                            <p class="text-sm font-medium mb-1">Regular loitering in school zone</p>
+                            <p class="text-xs text-slate-500 mb-3">Reported by User #1029 • Gomti Nagar</p>
+                            <button
+                                class="w-full py-2 bg-surface-container text-xs font-bold rounded border border-white/5 hover:bg-surface-bright transition-colors">Verify
+                                Report</button>
+                        </div>
+                    </div>
+                    <div class="mt-8 p-4 bg-surface-container-low rounded-xl border border-dashed border-slate-700">
+                        <div class="flex items-center gap-3 mb-2">
+                            <span class="material-symbols-outlined text-tertiary">analytics</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Heatmap
+                                Preview</span>
+                        </div>
+                        <div
+                            class="h-32 bg-slate-900 rounded-lg flex items-center justify-center relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_50%_50%,_#dc2626_0%,_transparent_50%)]">
+                            </div>
+                            <img alt="Map Data" class="w-full h-full object-cover opacity-20 grayscale"
+                                data-location="New Delhi"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJZ_r_SnuaQrgD3b2tsXJgUxhA7i-imgOA5-1yulP25ZDS4Y5u9dvcs70ICfeOhYyqvGmergT-z3MHQV416Q9VgdRfehrSd_ZLlp_iYh3GMyeBSeAhwC8VGysy3xNCP0769voKmW6GFXSVqo_RBtzgjkZrTr948qMP2c5_klF-83dJX7aQgRM9kJpJM31nzMiI0ISnE0Y_U5WzOear_psHiZByVGCKkKLTzqBNEf1ZKJeTx5GOKASvZQuWL39T9mtyyoh4W6fIK64" />
+                            <span class="text-[10px] text-slate-500 font-bold z-10">Map rendering disabled in
+                                dashboard</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Section -->
+        <footer
+            class="mt-16 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="text-lg font-black text-red-600 font-headline uppercase tracking-tighter">KAVACH</div>
+                <div class="flex gap-6">
+                    <a class="text-[10px] uppercase tracking-widest text-slate-500 hover:text-red-400 transition-colors"
+                        href="#">Privacy Policy</a>
+                    <a class="text-[10px] uppercase tracking-widest text-slate-500 hover:text-red-400 transition-colors"
+                        href="#">Terms of Service</a>
+                    <a class="text-[10px] uppercase tracking-widest text-slate-500 hover:text-red-400 transition-colors"
+                        href="#">Emergency 112</a>
+                </div>
+            </div>
+            <p class="text-[10px] uppercase tracking-widest text-slate-500">kavach @2026. Suraksha har kadam par. |
+                सुरक्षा हर कदम पर।</p>
+        </footer>
+    </main>
+    <!-- Floating Security Status Shield -->
+    <div
+        class="fixed bottom-8 right-8 bg-surface-container-highest p-4 rounded-xl border border-white/10 shadow-[0_20px_40px_rgba(5,15,28,0.4)] flex items-center gap-4 z-50">
+        <div class="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-emerald-500"
+                style="font-variation-settings: 'FILL' 1;">verified_user</span>
+        </div>
+        <div class="pr-2">
+            <p class="text-[10px] font-black text-emerald-500 uppercase leading-none mb-1">Safe / सुरक्षित</p>
+            <p class="text-xs font-bold text-on-surface">Systems Optimized</p>
+        </div>
+    </div>
+</body>
+
+</html>

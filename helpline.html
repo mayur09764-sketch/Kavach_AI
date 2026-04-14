@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffb4ab",
+                        "surface-container-low": "#121c2a",
+                        "on-secondary-fixed-variant": "#930013",
+                        "on-secondary-container": "#ffaea8",
+                        "on-secondary": "#68000a",
+                        "inverse-on-surface": "#27313f",
+                        "on-tertiary-fixed": "#001e30",
+                        "secondary-fixed": "#ffdad7",
+                        "inverse-primary": "#bf0715",
+                        "tertiary-container": "#0078b2",
+                        "tertiary-fixed-dim": "#90cdff",
+                        "inverse-surface": "#d9e3f6",
+                        "secondary-container": "#a40217",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "surface": "#091421",
+                        "on-tertiary-fixed-variant": "#004b71",
+                        "error": "#ffb4ab",
+                        "primary-container": "#dc2626",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed": "#410004",
+                        "surface-container-high": "#212b39",
+                        "on-primary-fixed": "#410002",
+                        "surface-container-lowest": "#050f1c",
+                        "surface-dim": "#091421",
+                        "on-background": "#d9e3f6",
+                        "surface-variant": "#2b3544",
+                        "on-surface-variant": "#e6bdb8",
+                        "on-primary-container": "#fff6f5",
+                        "surface-bright": "#303a48",
+                        "tertiary": "#90cdff",
+                        "surface-tint": "#ffb4ab",
+                        "surface-container-highest": "#2b3544",
+                        "on-tertiary": "#003450",
+                        "on-primary-fixed-variant": "#93000b",
+                        "secondary": "#ffb3ad",
+                        "secondary-fixed-dim": "#ffb3ad",
+                        "tertiary-fixed": "#cbe6ff",
+                        "outline-variant": "#5c403c",
+                        "on-error": "#690005",
+                        "background": "#091421",
+                        "outline": "#ac8884",
+                        "on-tertiary-container": "#f3f8ff",
+                        "on-surface": "#d9e3f6",
+                        "error-container": "#93000a",
+                        "primary-fixed": "#ffdad6",
+                        "surface-container": "#16202e",
+                        "on-primary": "#690005"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .bilingual-weight-110 {
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+
+<body class="bg-[#1F2937] text-on-surface font-body selection:bg-primary-container selection:text-white">
+    <!-- TopNavBar Component -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-slate-950/70 backdrop-blur-xl shadow-[0_20px_40px_rgba(5,15,28,0.4)] flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+        <div class="text-2xl font-black tracking-tighter text-red-600 dark:text-red-600 uppercase font-headline">
+            Kavach | कवच
+        </div>
+        <div
+            class="hidden md:flex items-center space-x-8 font-['Manrope'] antialiased text-sm font-medium tracking-wide">
+            <a class="text-slate-300 hover:text-white transition-colors hover:bg-white/5 px-3 py-1 rounded"
+                href="home_kavach.html">Home</a>
+            <a class="text-slate-300 hover:text-white transition-colors hover:bg-white/5 px-3 py-1 rounded"
+                href="maps.html">Safety Map</a>
+            <a class="text-slate-300 hover:text-white transition-colors hover:bg-white/5 px-3 py-1 rounded"
+                href="Aibot.html">AI
+                Chatbot</a>
+            <a class="text-red-500 font-bold border-b-2 border-red-600 pb-1" href="helpline.html">Helplines</a>
+            <a class="text-slate-300 hover:text-white transition-colors hover:bg-white/5 px-3 py-1 rounded"
+                href="missing.html">Missing Child</a>
+        </div>
+        <div class="flex items-center space-x-6">
+            <button
+                class="material-symbols-outlined text-slate-300 hover:text-white transition-all duration-300 scale-95 active:scale-90"
+                data-icon="notifications">notifications</button>
+            <div class="flex items-center space-x-4">
+                <span class="text-slate-300 text-sm font-medium">EN | हिं</span>
+                <button
+                    class="bg-primary-container text-on-primary-container px-6 py-2 rounded-md font-bold uppercase tracking-wider text-xs transition-transform scale-95 active:scale-90">Login</button>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto min-h-screen">
+        <!-- Header Section -->
+        <header class="mb-16">
+            <h1 class="font-headline text-5xl md:text-6xl font-extrabold tracking-tight text-on-surface mb-4">
+                📞 Helplines | हेल्पलाइन
+            </h1>
+            <p class="text-slate-400 text-xl font-light tracking-wide max-w-2xl">
+                Save these numbers. They save lives.
+            </p>
+        </header>
+        <!-- Featured National Emergency Card -->
+        <section class="mb-12">
+            <div
+                class="relative overflow-hidden rounded-xl bg-gradient-to-br from-primary-container to-on-secondary-fixed-variant p-8 md:p-12 shadow-2xl flex flex-col md:flex-row items-center justify-between group">
+                <div class="z-10 text-center md:text-left">
+                    <div class="flex items-center justify-center md:justify-start space-x-3 mb-4">
+                        <span class="material-symbols-outlined text-white text-4xl" data-weight="fill"
+                            style="font-variation-settings: 'FILL' 1;">emergency_home</span>
+                        <span class="text-white/80 font-bold tracking-widest uppercase text-sm">National Emergency
+                            Service</span>
+                    </div>
+                    <h2 class="font-headline text-7xl md:text-9xl font-black text-white tracking-tighter mb-2">112</h2>
+                    <p class="text-white/90 text-2xl font-medium bilingual-weight-110">अखिल भारतीय आपातकालीन नंबर</p>
+                </div>
+                <div class="mt-8 md:mt-0 z-10">
+                    <button
+                        class="bg-white text-primary-container hover:bg-slate-100 px-12 py-6 rounded-md font-black text-2xl shadow-xl transition-all duration-300 active:scale-95 flex items-center space-x-4">
+                        <span class="material-symbols-outlined text-3xl">call</span>
+                        <span>Call Now</span>
+                    </button>
+                </div>
+                <!-- Abstract Texture Overlay -->
+                <div
+                    class="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent">
+                </div>
+            </div>
+        </section>
+        <!-- Helpline Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Police Card -->
+            <div
+                class="bg-[#374151] hover:bg-surface-bright transition-all duration-300 p-8 rounded-xl flex flex-col justify-between group border border-white/5">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="bg-primary-container/20 p-4 rounded-lg">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            data-icon="local_police">local_police</span>
+                    </div>
+                    <span class="text-white/20 font-black text-5xl">100</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-2xl font-bold text-white mb-1">Police</h3>
+                    <p class="text-slate-400 bilingual-weight-110 mb-6">पुलिस सेवा</p>
+                    <div class="text-4xl font-black text-white mb-8 tracking-tight">100</div>
+                </div>
+                <button
+                    class="w-full bg-primary-container hover:bg-red-700 text-white py-4 rounded-md font-bold transition-all flex items-center justify-center space-x-2">
+                    <span class="material-symbols-outlined">call</span>
+                    <span>Call Now</span>
+                </button>
+            </div>
+            <!-- Women Helpline Card -->
+            <div
+                class="bg-[#374151] hover:bg-surface-bright transition-all duration-300 p-8 rounded-xl flex flex-col justify-between group border border-white/5">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="bg-primary-container/20 p-4 rounded-lg">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            data-icon="woman">woman</span>
+                    </div>
+                    <span class="text-white/20 font-black text-5xl">1091</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-2xl font-bold text-white mb-1">Women Helpline</h3>
+                    <p class="text-slate-400 bilingual-weight-110 mb-6">महिला हेल्पलाइन</p>
+                    <div class="text-4xl font-black text-white mb-8 tracking-tight">1091</div>
+                </div>
+                <button
+                    class="w-full bg-primary-container hover:bg-red-700 text-white py-4 rounded-md font-bold transition-all flex items-center justify-center space-x-2">
+                    <span class="material-symbols-outlined">call</span>
+                    <span>Call Now</span>
+                </button>
+            </div>
+            <!-- Women Ministry Card -->
+            <div
+                class="bg-[#374151] hover:bg-surface-bright transition-all duration-300 p-8 rounded-xl flex flex-col justify-between group border border-white/5">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="bg-primary-container/20 p-4 rounded-lg">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            data-icon="support_agent">support_agent</span>
+                    </div>
+                    <span class="text-white/20 font-black text-5xl">181</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-2xl font-bold text-white mb-1">Women Ministry</h3>
+                    <p class="text-slate-400 bilingual-weight-110 mb-6">महिला एवं बाल विकास मंत्रालय</p>
+                    <div class="text-4xl font-black text-white mb-8 tracking-tight">181</div>
+                </div>
+                <button
+                    class="w-full bg-primary-container hover:bg-red-700 text-white py-4 rounded-md font-bold transition-all flex items-center justify-center space-x-2">
+                    <span class="material-symbols-outlined">call</span>
+                    <span>Call Now</span>
+                </button>
+            </div>
+            <!-- Childline Card -->
+            <div
+                class="bg-[#374151] hover:bg-surface-bright transition-all duration-300 p-8 rounded-xl flex flex-col justify-between group border border-white/5">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="bg-primary-container/20 p-4 rounded-lg">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            data-icon="child_care">child_care</span>
+                    </div>
+                    <span class="text-white/20 font-black text-5xl">1098</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-2xl font-bold text-white mb-1">Childline</h3>
+                    <p class="text-slate-400 bilingual-weight-110 mb-6">चाइल्डलाइन</p>
+                    <div class="text-4xl font-black text-white mb-8 tracking-tight">1098</div>
+                </div>
+                <button
+                    class="w-full bg-primary-container hover:bg-red-700 text-white py-4 rounded-md font-bold transition-all flex items-center justify-center space-x-2">
+                    <span class="material-symbols-outlined">call</span>
+                    <span>Call Now</span>
+                </button>
+            </div>
+            <!-- Ambulance Card -->
+            <div
+                class="bg-[#374151] hover:bg-surface-bright transition-all duration-300 p-8 rounded-xl flex flex-col justify-between group border border-white/5">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="bg-primary-container/20 p-4 rounded-lg">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            data-icon="medical_services">medical_services</span>
+                    </div>
+                    <span class="text-white/20 font-black text-5xl">108</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-2xl font-bold text-white mb-1">Ambulance</h3>
+                    <p class="text-slate-400 bilingual-weight-110 mb-6">एम्बुलेंस सेवा</p>
+                    <div class="text-4xl font-black text-white mb-8 tracking-tight">108</div>
+                </div>
+                <button
+                    class="w-full bg-primary-container hover:bg-red-700 text-white py-4 rounded-md font-bold transition-all flex items-center justify-center space-x-2">
+                    <span class="material-symbols-outlined">call</span>
+                    <span>Call Now</span>
+                </button>
+            </div>
+            <!-- Fire Card -->
+            <div
+                class="bg-[#374151] hover:bg-surface-bright transition-all duration-300 p-8 rounded-xl flex flex-col justify-between group border border-white/5">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="bg-primary-container/20 p-4 rounded-lg">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            data-icon="fire_truck">fire_truck</span>
+                    </div>
+                    <span class="text-white/20 font-black text-5xl">101</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-2xl font-bold text-white mb-1">Fire</h3>
+                    <p class="text-slate-400 bilingual-weight-110 mb-6">दमकल सेवा</p>
+                    <div class="text-4xl font-black text-white mb-8 tracking-tight">101</div>
+                </div>
+                <button
+                    class="w-full bg-primary-container hover:bg-red-700 text-white py-4 rounded-md font-bold transition-all flex items-center justify-center space-x-2">
+                    <span class="material-symbols-outlined">call</span>
+                    <span>Call Now</span>
+                </button>
+            </div>
+            <!-- Poison Control Card - Spanning 2 columns on larger screens -->
+            <div
+                class="md:col-span-2 bg-[#374151] hover:bg-surface-bright transition-all duration-300 p-8 rounded-xl flex flex-col md:flex-row justify-between items-center group border border-white/5">
+                <div class="flex items-center space-x-6 mb-6 md:mb-0">
+                    <div class="bg-primary-container/20 p-4 rounded-lg">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            data-icon="skull">skull</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline text-2xl font-bold text-white mb-1">Poison Control</h3>
+                        <p class="text-slate-400 bilingual-weight-110">विष नियंत्रण केंद्र</p>
+                    </div>
+                </div>
+                <div class="text-center md:text-right mb-6 md:mb-0">
+                    <div class="text-4xl font-black text-white tracking-tight">1800-116-117</div>
+                </div>
+                <button
+                    class="w-full md:w-auto px-12 bg-primary-container hover:bg-red-700 text-white py-4 rounded-md font-bold transition-all flex items-center justify-center space-x-2">
+                    <span class="material-symbols-outlined">call</span>
+                    <span>Call Now</span>
+                </button>
+            </div>
+        </section>
+    </main>
+    <!-- Footer Component -->
+    <footer class="w-full border-t border-white/5 bg-slate-950 dark:bg-[#091421] tonal-layering spacing-12">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full font-['Inter'] text-xs uppercase tracking-widest">
+            <div class="mb-6 md:mb-0">
+                <span class="text-lg font-black text-red-600 font-headline tracking-tighter">KAVACH</span>
+                <p class="text-slate-500 mt-2 normal-case tracking-normal">kavach @2026. Suraksha har kadam par.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8">
+                <a class="text-slate-500 hover:text-red-400 transition-opacity opacity-80 hover:opacity-100"
+                    href="#">Privacy Policy</a>
+                <a class="text-slate-500 hover:text-red-400 transition-opacity opacity-80 hover:opacity-100"
+                    href="#">Terms of Service</a>
+                <a class="text-slate-500 hover:text-red-400 transition-opacity opacity-80 hover:opacity-100"
+                    href="#">Contact Us</a>
+                <a class="text-red-500 underline transition-opacity opacity-80 hover:opacity-100 font-bold"
+                    href="#">Emergency 112</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
